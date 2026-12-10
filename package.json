@@ -125,5 +125,10 @@
     "vite-plugin-pwa": "0.20.5",
     "vite-plugin-static-copy": "1.0.4",
     "vite-plugin-top-level-await": "1.4.4"
+  },
+  "overrides": {
+    "eslint": {
+      "cross-spawn": "7.1.2"
+    }
   }
 }
